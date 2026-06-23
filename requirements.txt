@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pdfplumber
+python-docx
+pandas
+openpyxl
+scikit-learn
+python-multipart
